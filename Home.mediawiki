@@ -1,3 +1,3 @@
 The board size is only limited by memory, as this repository does not ''set'' a limit.
 
-Patterns include [[Stiff Life]], [[Gosper Glider Gun]], [[Acorn]] and [[Random]].
+Patterns include [[Still Life]], [[Gosper Glider Gun]], [[Acorn]] and [[Random]].
