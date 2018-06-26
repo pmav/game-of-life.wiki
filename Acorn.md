@@ -1,0 +1,1 @@
+From little acorns, mighty oaks do grow. After 5206 generations, an acorn produces an oak tree comprising 633 live cells.
