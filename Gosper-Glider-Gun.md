@@ -1,0 +1,1 @@
+Made by Gosper, this is the first pattern to produce infinitely many live cells. In theory, there is no limit to the amount of gliders produced by this; it does not disappear after producing any gliders.
