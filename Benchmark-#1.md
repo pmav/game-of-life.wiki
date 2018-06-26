@@ -1,0 +1,1 @@
+Benchmark #1 starts with a long line, and every cell is displayed in a 2×2 pixels square. It would form a Sierpinski Triangle if the x dimension was replaced by the time dimension, with x fixed to the center column.
